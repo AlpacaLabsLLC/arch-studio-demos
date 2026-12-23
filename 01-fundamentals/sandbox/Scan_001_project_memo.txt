@@ -1,0 +1,44 @@
+[SYNTHETIC TRAINING FIXTURE: Lever House, 14th Floor Commercial Fit-Out (390 Park Ave, NYC). Fictional training scenario set in a historic landmark building. Do not use on real projects.]
+DATE: 2026-08-18
+FILE: Scan_001_project_memo.pdf (OCR export, pages 1-2)
+FROM: Park Avenue Commercial Interiors Group (Project Liaison: Priya Nair)
+TO: Lever House 14th Floor Design Team
+SUBJECT: Schematic Design Kickoff Memo - Lever House Tenant Fit-Out
+
+1. PROJECT SCOPE
+Lever House 14th Floor Commercial Fit-Out is a fictional 14,500 RSF combined
+tenant renovation covering the 14th floor office suite and ground-level
+gallery/retail lobby annex at 390 Park Avenue, New York, NY. Target schematic
+design sign-off is November 12, 2026. Target construction start is Q2 2027,
+contingent on investment committee capital approval scheduled for January 2027.
+
+2. EXISTING CONDITIONS (PRELIMINARY)
+Existing steel perimeter framing on grid lines A-D appears intact per visual
+walk; structural engineer review is pending. Base-building curtain-wall
+glazing along the south bay was serviced in 2019, and no active water
+intrusion history was reported by building staff during the July site visit.
+(Warranty documents were not included in the landlord packet.)
+
+3. PROGRAM NOTES
+- Open Studio (Room 101) and Design Library & Material Wall (Room 106) remain
+  open in layout, with ambient lighting per current Lever House tenant standards.
+- Boardroom (Room 104) shall seat 24 people at 1,100 SF net.
+- Plan 2 quiet acoustic focus booths along the east perimeter (Room 107).
+- Pantry & Lounge (Room 102) requires durable lounge seating and soft floor
+  transition at the south double doors.
+- Protect the existing heritage lobby plaque on the north core wall.
+
+4. CODE & PERMITTING STATUS
+Code jurisdiction, adopted building code edition, and landmark filing status
+confirmation are pending from the project expediter and building official.
+Submit pre-application questions prior to design development.
+
+5. ENVELOPE NOTE (PAGE 2)
+Replace south clerestory interior glazing units with low-E units, thermal rating
+[OCR NOTE: bottom margin of page 2 cropped at right edge; glazing U-factor
+specification reads "max U-0.3..." - digits after decimal truncated]
+
+6. ATTACHMENTS LISTED
+- Current tenant interior standards binder (verify latest revision before quoting)
+- Preliminary room schedule export (sheet A-102, check against this memo)
+- Preliminary FF&E budget worksheet v4
