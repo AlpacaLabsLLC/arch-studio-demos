@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Deterministic checker for Mercer Library Annex synthetic schedule CSVs.
+"""Deterministic checker for Lever House synthetic schedule CSVs.
 
 Zero external dependencies (Python 3 standard library only: csv, math, pathlib, sys).
 
@@ -399,7 +399,7 @@ def main(argv: list[str]) -> int:
     else:
         norma_index, index_issues = None, []
 
-    print("Mercer Library Annex - Deterministic Schedule & Budget Check")
+    print("Lever House (14th Floor Fit-Out) - Deterministic Schedule & Budget Check")
     print(f"Room schedule : {room_path}")
     print(f"FF&E budget   : {ffe_path}")
     if index_path is not None:

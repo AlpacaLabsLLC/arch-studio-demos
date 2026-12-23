@@ -1,26 +1,26 @@
-[SYNTHETIC TRAINING FIXTURE: Mercer Library Annex. Fictional project material for training only. Do not use on real projects.]
+[SYNTHETIC TRAINING FIXTURE: Lever House, 14th Floor Commercial Fit-Out (390 Park Ave, NYC). Fictional training scenario set in a historic landmark building. Do not use on real projects.]
 meeting_dump_oct14.txt (raw pasted chat + huddle notes, unedited)
-Date: 2026-10-14, 2:30 PM - quick post-walk huddle (Mercer Library Annex)
+Date: 2026-10-14, 2:30 PM - quick post-walk huddle (Lever House 14th Floor)
 Captured via meeting auto-transcriber + pasted chat snippets
 
-- 14:32 [notes] Confirmed by Priya: donor plaque on north pilaster stays in
-  place. Demo contractor to install protective plywood box over plaque prior to
+- 14:32 [notes] Confirmed by Priya: heritage lobby plaque on north core wall stays
+  in place. Demo contractor to install protective plywood box over plaque prior to
   adjacent work.
 - 14:35 [walk follow-up] East perimeter south window latch sticks and will not
   seat flush. Note in chat: "probably frame racking, replace whole curtain wall."
   (Nobody opened the frame or had a glazier inspect.)
-- 14:39 [booths] Facilities asked again if 3 acoustic study booths can fit if
+- 14:39 [booths] Operations asked again if 3 acoustic focus booths can fit if
   budget permits. NO approval recorded in this meeting. Someone muttered "STC 35
   is fine right?" - needs check against current Rev 3 standards!
-- 14:43 [FF&E chat] Procurement note pasted: "keep ML-CH-210 on the quote, vendor
+- 14:43 [FF&E chat] Procurement note pasted: "keep LH-CH-210 on the quote, vendor
   thinks they have a few left in the warehouse." Check current standard chair
   SKU and Norma index status before ordering.
-- 14:48 [lighting] 3500K agreed for east reading room. West bay fixture swap
+- 14:48 [lighting] 3500K agreed for east open studio. West bay fixture swap
   is still TBD pending electrician quote.
 - 14:52 [random action items]
   * someone check the cropped U-factor page from the August memo (no owner/date)
-  * measure Community Room 104 net clear area and confirm 1,100 vs 1,250 SF
-  * verify oak reading table lead time with Cedarline
+  * measure Boardroom 104 net clear area and confirm 1,100 vs 1,250 SF
+  * verify walnut studio table lead time with Cedarline
 - 14:56 [tool note] Reminder: this transcript came from a meeting app's
   auto-transcriber. Confirm whether the IT-approved app covers its embedded AI
   summary feature before uploading project notes.

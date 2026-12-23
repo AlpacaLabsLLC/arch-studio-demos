@@ -12,7 +12,7 @@ Start here if you are an architect, interior designer, project manager, or real-
 
 | Folder | What You Get |
 |--------|--------------|
-| [`01-fundamentals/`](01-fundamentals/README.md) | 6 progressive hands-on exercises (~90 min total) over the fictional **Mercer Library Annex** project, starter `AGENTS.md` / `SKILL.md` templates, facilitator answer key, and a zero-dependency Python verification script |
+| [`01-fundamentals/`](01-fundamentals/README.md) | 6 progressive hands-on exercises (~90 min total) set in a synthetic **Lever House, 14th Floor Commercial Fit-Out** scenario (390 Park Ave, NYC), starter `AGENTS.md` / `SKILL.md` templates, facilitator answer key, and a zero-dependency Python verification script |
 
 Related public resources:
 - [ALPA Three-Track AI Reading and Teaching Guide](https://alpa.llc/docs/ai-reading-and-teaching-guide/)

@@ -1,11 +1,11 @@
-[SYNTHETIC TRAINING FIXTURE: Mercer Library Annex. Fictional project material for training only. Do not use on real projects.]
+[SYNTHETIC TRAINING FIXTURE: Lever House, 14th Floor Commercial Fit-Out (390 Park Ave, NYC). Fictional training scenario set in a historic landmark building. Do not use on real projects.]
 sku,manufacturer,product_name,category,status,replacement_sku,unit_list_usd,spec_note,index_source
-ML-CH-402,Alder Contract,Northbend Task Chair Series 4,Seating,active,,485.00,Approved Rev 3 standard chair; 10-year warranty,synthetic mirror of read-only Norma index (live: mcp.normaindex.com)
-ML-CH-210,Alder Contract,Northbend Task Chair Series 2,Seating,discontinued,ML-CH-402,420.00,Discontinued 2025-11; no warranty parts after 2026-06,synthetic mirror of read-only Norma index (live: mcp.normaindex.com)
-ML-CH-409,Alder Contract,Northbend Lounge Armchair,Seating,active,,920.00,Near-match SKU to ML-CH-402 (lounge frame not task chair),synthetic mirror of read-only Norma index (live: mcp.normaindex.com)
-ML-TB-110,Cedarline Millwork,Oak Reading Table 8-Seat,Tables,active,,1850.00,FSC white oak; power trough ready,synthetic mirror of read-only Norma index (live: mcp.normaindex.com)
-ML-TB-115,Cedarline Millwork,Folding Community Table,Tables,active,,640.00,Flip-top casters with locking brakes,synthetic mirror of read-only Norma index (live: mcp.normaindex.com)
-ML-AB-040,QuietPod Systems,Acoustic Study Booth STC 40,Booths,active,,11500.00,Tested STC 40 per ASTM E90,synthetic mirror of read-only Norma index (live: mcp.normaindex.com)
-ML-LT-350,LumenPath,Linear LED Pendant 3500K,Lighting,active,,520.00,3500K CRI 90+ 0-10V dimming,synthetic mirror of read-only Norma index (live: mcp.normaindex.com)
-ML-BK-200,ShelfWorks,Steel Bookstack Double-Faced,Shelving,active,,1320.00,Supports 42 in and 48 in aisle layouts,synthetic mirror of read-only Norma index (live: mcp.normaindex.com)
-ML-DK-101,Cedarline Millwork,Circulation Desk Module,Casework,active,,14800.00,Includes 34 in max height ADA transaction counter,synthetic mirror of read-only Norma index (live: mcp.normaindex.com)
+LH-CH-402,Alder Contract,Park Ave Task Chair Series 4,Seating,active,,485.00,Approved Rev 3 standard chair; 10-year warranty,synthetic mirror of read-only Norma index (live: mcp.normaindex.com)
+LH-CH-210,Alder Contract,Park Ave Task Chair Series 2,Seating,discontinued,LH-CH-402,420.00,Discontinued 2025-11; no warranty parts after 2026-06,synthetic mirror of read-only Norma index (live: mcp.normaindex.com)
+LH-CH-409,Alder Contract,Park Ave Lounge Armchair,Seating,active,,920.00,Near-match SKU to LH-CH-402 (lounge frame not task chair),synthetic mirror of read-only Norma index (live: mcp.normaindex.com)
+LH-TB-110,Cedarline Millwork,Walnut Studio Table 8-Seat,Tables,active,,1850.00,FSC walnut; power trough ready,synthetic mirror of read-only Norma index (live: mcp.normaindex.com)
+LH-TB-115,Cedarline Millwork,Folding Boardroom Table,Tables,active,,640.00,Flip-top casters with locking brakes,synthetic mirror of read-only Norma index (live: mcp.normaindex.com)
+LH-AB-040,QuietPod Systems,Acoustic Focus Booth STC 40,Booths,active,,11500.00,Tested STC 40 per ASTM E90,synthetic mirror of read-only Norma index (live: mcp.normaindex.com)
+LH-LT-350,LumenPath,Linear LED Pendant 3500K,Lighting,active,,520.00,3500K CRI 90+ 0-10V dimming,synthetic mirror of read-only Norma index (live: mcp.normaindex.com)
+LH-BK-200,ShelfWorks,Steel Material Shelving Double-Faced,Shelving,active,,1320.00,Supports 42 in and 48 in aisle layouts,synthetic mirror of read-only Norma index (live: mcp.normaindex.com)
+LH-DK-101,Cedarline Millwork,Reception Desk Module,Casework,active,,14800.00,Includes 34 in max height ADA transaction counter,synthetic mirror of read-only Norma index (live: mcp.normaindex.com)

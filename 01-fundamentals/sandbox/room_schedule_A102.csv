@@ -1,15 +1,15 @@
-[SYNTHETIC TRAINING FIXTURE: Mercer Library Annex. Fictional project material for training only. Do not use on real projects.]
+[SYNTHETIC TRAINING FIXTURE: Lever House, 14th Floor Commercial Fit-Out (390 Park Ave, NYC). Fictional training scenario set in a historic landmark building. Do not use on real projects.]
 room_id,room_name,level,count,unit_area_sf,total_area_sf,unit,notes
-101,Main Reading Room,1,1,4200,4200,SF,East wing
-102,Children's Corner,1,1,1450,1450,SF,South bay
-103,Circulation Desk & Lobby,1,1,980,980,SF,Main entry
-104,Community Meeting Room,1,1,1250,1250,SF,Memo states 1100 SF net
-105,Quiet Study Alcove,1,1,180,180,SF,East perimeter
-105,Quiet Study Alcove,1,1,180,180,SF,Imported from Rev A sheet
-106,Periodicals & Stacks,1,1,2100,2100,SF,North wing
-107,Acoustic Study Booth,1,3,48,96,SF,Prefab booth unit
-108,Local History Archive,1,1,620,620,SF,Secured room
-109,Staff Workroom,1,1,36,36,SM,Check unit conversion to SF
-110,Flexible Reading Bay,1,,210,210,SF,Count missing in export
-111,IT & AV Closet,1,1,140,140,SF,Ventilated
+101,Open Studio,14,1,4200,4200,SF,East wing
+102,Pantry & Lounge,14,1,1450,1450,SF,South bay
+103,Reception & Gallery Annex,1,1,980,980,SF,Ground lobby entry
+104,Boardroom,14,1,1250,1250,SF,Memo states 1100 SF net
+105,Quiet Focus Alcove,14,1,180,180,SF,East perimeter
+105,Quiet Focus Alcove,14,1,180,180,SF,Imported from Rev A sheet
+106,Design Library & Material Wall,14,1,2100,2100,SF,North wing
+107,Acoustic Focus Booth,14,3,48,96,SF,Prefab booth unit
+108,Archive & Print Room,14,1,620,620,SF,Secured room
+109,Core Restrooms,14,1,36,36,SM,Check unit conversion to SF
+110,Flexible Collaboration Bay,14,,210,210,SF,Count missing in export
+111,IT / IDF Closet,14,1,140,140,SF,Ventilated
 TOTAL,Schedule Total (reported),,,,11262,SF,Stated total omits duplicate row 105

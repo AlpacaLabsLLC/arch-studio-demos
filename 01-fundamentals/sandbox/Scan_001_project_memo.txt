@@ -1,41 +1,44 @@
-[SYNTHETIC TRAINING FIXTURE: Mercer Library Annex. Fictional project material for training only. Do not use on real projects.]
+[SYNTHETIC TRAINING FIXTURE: Lever House, 14th Floor Commercial Fit-Out (390 Park Ave, NYC). Fictional training scenario set in a historic landmark building. Do not use on real projects.]
 DATE: 2026-08-18
 FILE: Scan_001_project_memo.pdf (OCR export, pages 1-2)
-FROM: Northbend Public Facilities Office (Project Liaison: Priya Nair)
-TO: Mercer Library Annex Design Team
-SUBJECT: Schematic Design Kickoff Memo - Mercer Library Annex
+FROM: Park Avenue Commercial Interiors Group (Project Liaison: Priya Nair)
+TO: Lever House 14th Floor Design Team
+SUBJECT: Schematic Design Kickoff Memo - Lever House Tenant Fit-Out
 
 1. PROJECT SCOPE
-Mercer Library Annex is a 14,500 SF gross municipal renovation of the east reading
-room and community wing in Northbend, US. Target schematic design sign-off is
-November 12, 2026. Target construction start is Q2 2027, contingent on city
-council bond vote scheduled for January 2027.
+Lever House 14th Floor Commercial Fit-Out is a fictional 14,500 RSF combined
+tenant renovation covering the 14th floor office suite and ground-level
+gallery/retail lobby annex at 390 Park Avenue, New York, NY. Target schematic
+design sign-off is November 12, 2026. Target construction start is Q2 2027,
+contingent on investment committee capital approval scheduled for January 2027.
 
 2. EXISTING CONDITIONS (PRELIMINARY)
-Existing steel moment frames on grid lines A-D appear intact per visual walk;
-structural engineer review is pending. The roof membrane was replaced in 2019,
-and no active leak history was reported by building staff during the July site
-visit. (Warranty documents were not included in the facilities packet.)
+Existing steel perimeter framing on grid lines A-D appears intact per visual
+walk; structural engineer review is pending. Base-building curtain-wall
+glazing along the south bay was serviced in 2019, and no active water
+intrusion history was reported by building staff during the July site visit.
+(Warranty documents were not included in the landlord packet.)
 
 3. PROGRAM NOTES
-- Main Reading Room (Room 101) and Periodicals & Stacks (Room 106) remain open
-  in layout, with reading-room lighting per current Northbend library standards.
-- Community Meeting Room (Room 104) shall seat 48 people at 1,100 SF net.
-- Plan 2 quiet acoustic study booths along the east perimeter (Room 107).
-- Children's Corner (Room 102) requires durable lounge seating and soft floor
+- Open Studio (Room 101) and Design Library & Material Wall (Room 106) remain
+  open in layout, with ambient lighting per current Lever House tenant standards.
+- Boardroom (Room 104) shall seat 24 people at 1,100 SF net.
+- Plan 2 quiet acoustic focus booths along the east perimeter (Room 107).
+- Pantry & Lounge (Room 102) requires durable lounge seating and soft floor
   transition at the south double doors.
-- Retain the existing historic donor plaque on the north pilaster.
+- Protect the existing heritage lobby plaque on the north core wall.
 
 4. CODE & PERMITTING STATUS
-Code jurisdiction confirmation is pending from the Northbend Building Official.
+Code jurisdiction, adopted building code edition, and landmark filing status
+confirmation are pending from the project expediter and building official.
 Submit pre-application questions prior to design development.
 
 5. ENVELOPE NOTE (PAGE 2)
-Replace south clerestory insulated glazing units with low-E units, thermal rating
+Replace south clerestory interior glazing units with low-E units, thermal rating
 [OCR NOTE: bottom margin of page 2 cropped at right edge; glazing U-factor
 specification reads "max U-0.3..." - digits after decimal truncated]
 
 6. ATTACHMENTS LISTED
-- Current interior standards binder (verify latest revision before quoting)
+- Current tenant interior standards binder (verify latest revision before quoting)
 - Preliminary room schedule export (sheet A-102, check against this memo)
 - Preliminary FF&E budget worksheet v4

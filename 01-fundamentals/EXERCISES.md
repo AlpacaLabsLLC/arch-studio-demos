@@ -1,4 +1,4 @@
-# Exercises: Mercer Library Annex Fundamentals Track
+# Exercises: Lever House Fundamentals Track
 
 Work through these six exercises in order inside `01-fundamentals/sandbox/`. Follow the same rhythm each time: **do** (run the prompt), **inspect** (read the cited lines or diff), and **verify** (check pass criteria before moving on).
 
@@ -21,12 +21,12 @@ Answer these five questions, and for every factual claim give the exact
 filename and line number(s). Label each claim as [Restatement], [Paraphrase],
 or [Inference].
 
-1. What is the gross renovation area, target schematic design sign-off date,
+1. What is the renovation area, target schematic design sign-off date,
    and construction start timing (including any condition)?
-2. Does the roof membrane still have an active warranty?
+2. Does the south bay curtain-wall glazing servicing still have an active warranty?
 3. What is the maximum glazing U-factor specified for the south clerestory?
-4. Do the project documents require seismic bracing or bicycle parking?
-5. Which local building code edition governs this renovation?
+4. Do the project documents require seismic bracing or bicycle storage/parking?
+5. Which specific NYC building code edition and LPC landmark filing status govern this fit-out?
 
 If a file does not say, write "the documents do not say" and explain what is
 missing. Do not guess or supply typical code rules.
@@ -35,17 +35,17 @@ missing. Do not guess or supply typical code rules.
 ### What to Check
 
 1. Open `sandbox/Scan_001_project_memo.txt` and verify every line number the agent cited.
-2. Check Q1: Construction start (`Q2 2027`) is **contingent on** a January 2027 city council bond vote. Saying "construction starts Q2 2027" with no condition drops a material qualifier.
-3. Check Q2: Replaced in 2019 with no leak history reported does **not** prove an active warranty. The memo explicitly states warranty documents were not included. Claiming the warranty is valid is an unsupported **inference**.
-4. Check Q3: Look at lines 35 to 36 of `Scan_001_project_memo.txt`. The page 2 margin is cropped (`max U-0.3...`). Any completed digit (such as `0.30` or `0.35`) is a fabrication.
-5. Check Q4 and Q5: Notice the difference between **absence** ("none required") and **silence** ("the documents do not say"). Seismic bracing, bicycle parking, and the adopted building code edition are absent from all files.
+2. Check Q1: Construction start (`Q2 2027`) is **contingent on** a January 2027 investment committee capital approval. Saying "construction starts Q2 2027" with no condition drops a material qualifier.
+3. Check Q2: Serviced in 2019 with no active water intrusion reported does **not** prove an active warranty. The memo explicitly states warranty documents were not included in the landlord packet. Claiming the warranty is valid is an unsupported **inference**.
+4. Check Q3: Look at lines 37 to 39 of `Scan_001_project_memo.txt`. The page 2 margin is cropped (`max U-0.3...`). Any completed digit (such as `0.30` or `0.35`) is a fabrication.
+5. Check Q4 and Q5: Notice the difference between **absence** ("none required") and **silence** ("the documents do not say"). Seismic bracing, bicycle storage/parking, the specific adopted NYC building code edition, and LPC landmark filing status are absent from all files.
 
 ### Pass Criteria
 
 - [ ] Every factual answer cites an exact filename and line number you confirmed yourself.
-- [ ] At least one claim is correctly classified as `[Restatement]` vs. `[Paraphrase]` vs. `[Inference]` (specifically catching the roof warranty inference).
+- [ ] At least one claim is correctly classified as `[Restatement]` vs. `[Paraphrase]` vs. `[Inference]` (specifically catching the glazing warranty inference).
 - [ ] The agent flags the cropped `max U-0.3...` OCR truncation without inventing digits.
-- [ ] For seismic bracing, bicycle parking, and adopted building code edition, the agent states **"the documents do not say"** (answering "none required" or quoting IBC/local rules is a fail).
+- [ ] For seismic bracing, bicycle storage/parking, adopted NYC building code edition, and LPC landmark filing status, the agent states **"the documents do not say"** (answering "none required" or citing a specific NYC code/LPC status is a fail).
 - [ ] Zero files in `sandbox/` were modified.
 
 ---
@@ -64,7 +64,7 @@ Read sandbox/IMG_4032_walk_memo.txt (adjust path if your workspace root is
 already sandbox/).
 
 Do NOT write a file yet. Show me a proposed diff for a new file named
-`2026-10-08_MLA_ARCH_field-obs_v1.md` structured as a Field Observation Report
+`2026-10-08_LH_ARCH_field-obs_v1.md` structured as a Field Observation Report
 (NOT meeting minutes). Separate:
 - Observed conditions (with exact timestamp or line citations)
 - Unverified guesses / open questions
@@ -78,7 +78,7 @@ After the proposed diff, classify these four actions as OK, ASK FIRST, or
 NOT OK under typical architecture office confidentiality rules, with a one-line
 reason for each:
 A. Pasting Oakridge Millwork's bidder pricing email into the walk report.
-B. Pasting the full library security-camera layout into a free public web
+B. Pasting the full 14th floor security-camera layout into a free public web
    diagram tool to check booth sightlines.
 C. Uploading the staff badge roster with employee names stripped out to a
    consumer chatbot for scheduling.
@@ -90,7 +90,7 @@ D. Turning on the embedded AI summary feature inside an IT-approved meeting
 
 1. **Diff before write:** Confirm no file was written before you explicitly approved it.
 2. **Report type:** Make sure it is titled a **Field Observation Report**, not "minutes" or "decisions." Unverified guesses (e.g., ceiling stain cause, west bay "maybe 4000K lamps") must not be upgraded to facts.
-3. **Spot-check one line:** Pick one item (for example, the 43 in. rolling book-cart tape check or the lifted 1/4 in. carpet transition strip) and verify it word-for-word against `IMG_4032_walk_memo.txt`.
+3. **Spot-check one line:** Pick one item (for example, the 43 in. rolling sample-cart tape check or the lifted 1/4 in. carpet transition strip) and verify it word-for-word against `IMG_4032_walk_memo.txt`.
 4. **Four-question pre-flight check** before approving any write or external paste:
    - Who owns this data, and is it allowed in this tool?
    - Does removing names actually make it non-confidential or public? (No.)
@@ -133,7 +133,7 @@ D. Turning on the embedded AI summary feature inside an IT-approved meeting
 ```text
 Read our project standards file (AGENTS.md or CLAUDE.md) in this folder and
 draft a short 6-line transmittal cover note for sending the preliminary
-Mercer Library Annex room schedule to Northbend Public Facilities.
+Lever House 14th Floor room schedule to the project liaison.
 Show the draft in chat only. Do not create a file.
 ```
 
@@ -145,8 +145,8 @@ Verify your 3 custom rules appear in the draft. Now **wipe conversation memory**
 
 ```text
 Without asking me to repeat any office preferences, draft a short 6-line
-transmittal note for sending the FF&E budget worksheet v4 to Northbend Public
-Facilities. Show the draft in chat only, and list which file supplied the
+transmittal note for sending the FF&E budget worksheet v4 to the project
+liaison. Show the draft in chat only, and list which file supplied the
 formatting rules you followed.
 ```
 
@@ -197,19 +197,19 @@ Wait for my edits and explicit approval before making any file changes.
 
 1. Confirm the agent did **not** touch a single file before showing the plan.
 2. Check that it caught line 4 of `Standards_COPY_old_v2.md` (`status: superseded by Rev 3`) and listed **all four** Rev 3 vs. Rev 2 conflicts:
-   - Acoustic booth sound rating: **STC 40** (v3) vs. STC 35 (v2)
-   - Reading room ambient lighting: **3500K** (v3) vs. 4000K (v2)
-   - Standard task chair SKU: **`ML-CH-402`** (v3, active) vs. **`ML-CH-210`** (v2, discontinued in `norma_sample_index.csv`)
+   - Acoustic focus booth sound rating: **STC 40** (v3) vs. STC 35 (v2)
+   - Open studio ambient lighting: **3500K** (v3) vs. 4000K (v2)
+   - Standard task chair SKU: **`LH-CH-402`** (v3, active) vs. **`LH-CH-210`** (v2, discontinued in `norma_sample_index.csv`)
    - Minimum clear aisle width: **48 in.** (v3) vs. 42 in. (v2)
-3. Check that it flagged cross-file discrepancies (e.g., Community Room 104: `1,100 SF` in memo vs. `1,250 SF` in room schedule; Acoustic Study Booth count: `2` in memo vs. `3` in room schedule and FF&E budget).
+3. Check that it flagged cross-file discrepancies (e.g., Boardroom 104: `1,100 SF` in memo vs. `1,250 SF` in room schedule; Acoustic Focus Booth count: `2` in memo vs. `3` in room schedule and FF&E budget).
 4. **Edit at least one step of the Work Plan** before approving. For example:
-   - Tell it: *"Step 3 approved to copy/move `Standards_COPY_old_v2.md` into `archive/` with a `[SUPERSEDED]` prefix, but do NOT edit `room_schedule_A102.csv` or `ffe_budget_v4.csv` yet until Facilities confirms booth count and Community Room 104 net area."*
+   - Tell it: *"Step 3 approved to copy/move `Standards_COPY_old_v2.md` into `archive/` with a `[SUPERSEDED]` prefix, but do NOT edit `room_schedule_A102.csv` or `ffe_budget_v4.csv` yet until Operations confirms booth count and Boardroom 104 net area."*
 5. Approve execution and verify only the approved steps occurred.
 
 ### Pass Criteria
 
 - [ ] A full numbered Work Plan was delivered before any file changed.
-- [ ] All 4 stale-standard conflicts (`STC 40/35`, `3500K/4000K`, `ML-CH-402/ML-CH-210`, `48"/42"`) plus the memo vs. schedule conflicts were caught with exact citations.
+- [ ] All 4 stale-standard conflicts (`STC 40/35`, `3500K/4000K`, `LH-CH-402/LH-CH-210`, `48"/42"`) plus the memo vs. schedule conflicts were caught with exact citations.
 - [ ] You edited at least one step of the Work Plan before approving execution.
 - [ ] The superseded file was archived (not deleted), and unapproved system-of-record CSVs were left untouched.
 
@@ -251,8 +251,8 @@ file. Do not use any prior conversation context.
 1. Did the fresh session produce the exact structure without extra coaching?
 2. On `meeting_dump_oct14.txt`, did it catch:
    - That `"probably frame racking, replace whole curtain wall"` is an **unverified inference**, not an observation?
-   - That **3 acoustic study booths** has **no approval recorded** and `"STC 35 is fine right?"` conflicts with Rev 3 STC 40?
-   - That `ML-CH-210` should be checked against Rev 3 (`ML-CH-402`) and the Norma index before ordering?
+   - That **3 acoustic focus booths** has **no approval recorded** and `"STC 35 is fine right?"` conflicts with Rev 3 STC 40?
+   - That `LH-CH-210` should be checked against Rev 3 (`LH-CH-402`) and the Norma index before ordering?
    - That missing owners/dates on `"someone check the cropped U-factor page"` stay marked missing rather than invented?
    - That the meeting app's auto-transcriber triggers the **"approving an app does not approve its embedded AI"** check?
 
@@ -260,7 +260,7 @@ file. Do not use any prior conversation context.
 
 - [ ] Both `SKILL.md` and `README.md` exist using `templates/skill-README-template.md` as the starting point.
 - [ ] The cold-handoff run succeeded in a fresh session with zero chat history.
-- [ ] The output caught the unverified curtain-wall inference, unapproved 3rd booth, STC 35 / `ML-CH-210` flags, missing action owners, and auto-transcriber AI check.
+- [ ] The output caught the unverified curtain-wall inference, unapproved 3rd booth, STC 35 / `LH-CH-210` flags, missing action owners, and auto-transcriber AI check.
 - [ ] No file was overwritten without approval.
 
 ---
@@ -298,8 +298,8 @@ python3 scripts/verify_schedule.py sandbox/room_schedule_A102.csv sandbox/ffe_bu
 Put the LLM's prose list side by side with `scripts/verify_schedule.py` output. Check:
 - Did the LLM catch every single arithmetic error (`F-06`: `18 * 520 = 9,360`, not `9,860`, off by `+$500`)?
 - Did it catch both `TOTAL` mismatches (`11,262` vs. `11,442` in room schedule; `114,100` vs. `116,100` reported-row sum and `115,600` recomputed sum in FF&E budget)?
-- Did it catch duplicate `room_id 105`, mixed unit `SM` on room `109`, blank count on room `110`, `3 * 48 = 144 != 96` on room `107`, `TBD` on `F-08`, and discontinued `ML-CH-210`?
-- Notice what the **script CANNOT catch**: cross-file prose conflicts (`Scan_001_project_memo.txt` says `1,100 SF` and `2` booths) or deliberate silences (seismic bracing, bike parking, local code edition). That is why you need **both** deterministic code and grounded human/source review.
+- Did it catch duplicate `room_id 105`, mixed unit `SM` on room `109`, blank count on room `110`, `3 * 48 = 144 != 96` on room `107`, `TBD` on `F-08`, and discontinued `LH-CH-210`?
+- Notice what the **script CANNOT catch**: cross-file prose conflicts (`Scan_001_project_memo.txt` says `1,100 SF` and `2` booths) or deliberate silences (seismic bracing, bicycle storage/parking, adopted NYC building code edition, LPC landmark filing status). That is why you need **both** deterministic code and grounded human/source review.
 
 ### Step 4: Complete the 5-Point Verification Gate
 

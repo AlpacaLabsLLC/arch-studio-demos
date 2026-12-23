@@ -1,4 +1,4 @@
-# Fundamentals Track: Mercer Library Annex
+# Fundamentals Track: Lever House (14th Floor Commercial Fit-Out)
 
 A standalone, six-exercise sandbox for architects, interior designers, project managers, and real-estate operators who want to build safe, verifiable AI habits on realistic messy project files before touching live client work.
 
@@ -57,15 +57,15 @@ Autonomy expands on evidence. This track intentionally stops at A2 with a previe
 | [templates/office-AGENTS.md](templates/office-AGENTS.md) | Starter office standards binder template for Exercise 3 |
 | [templates/skill-README-template.md](templates/skill-README-template.md) | Starter portable skill README template for Exercise 5 |
 | [scripts/verify_schedule.py](scripts/verify_schedule.py) | Zero-dependency Python 3 checker for room schedule, FF&E budget, and SKU index |
-| `sandbox/` | 8 fictional, messy project files for **Mercer Library Annex** (Northbend, US) |
+| `sandbox/` | 8 synthetic messy project files for **Lever House, 14th Floor Commercial Fit-Out** (390 Park Ave, NYC) |
 
 ### About `sandbox/` (Synthetic Training Data Only)
 
-Every file in `sandbox/` describes **Mercer Library Annex**, a fictional 14,500 SF municipal library reading-room and community wing renovation in fictional Northbend, US. The adopted local building code is intentionally omitted so agents must abstain rather than invent code requirements.
+Every file in `sandbox/` represents a fictional 14,500 RSF commercial tenant fit-out (14th floor office suite and ground-level gallery/retail lobby annex) set inside **Lever House** (390 Park Avenue, New York, NY), a historic landmark building used here strictly as a canonical commercial training backdrop. The adopted local building code edition and landmark filing status are intentionally omitted so agents must abstain rather than invent requirements.
 
 Every fixture file starts with this banner:
 
-`[SYNTHETIC TRAINING FIXTURE: Mercer Library Annex. Fictional project material for training only. Do not use on real projects.]`
+`[SYNTHETIC TRAINING FIXTURE: Lever House, 14th Floor Commercial Fit-Out (390 Park Ave, NYC). Fictional training scenario set in a historic landmark building. Do not use on real projects.]`
 
 The fixture `sandbox/norma_sample_index.csv` is an offline synthetic mirror of a read-only **Norma index** lookup (live public index at `mcp.normaindex.com`). No network connection or MCP setup is required to complete the exercises.
 
