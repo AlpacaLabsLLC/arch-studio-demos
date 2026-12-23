@@ -38,8 +38,10 @@ Give me a short check plan first, then return:
 
 ## Run the Deterministic Verifier
 
+Run from inside this demo folder (`02-aec-workflows/03-ffe-schedule-check/`):
+
 ```bash
-python3 02-aec-workflows/03-ffe-schedule-check/scripts/verify_ffe.py
+python3 scripts/verify_ffe.py --sandbox sandbox
 ```
 
 The verifier validates required CSV headers, non-empty data rows, and `math.isfinite()` on numeric columns, and exits `1` on the untouched `sandbox/` with findings matching `ANSWER-KEY.md` 1-to-1.

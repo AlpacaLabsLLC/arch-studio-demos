@@ -51,8 +51,10 @@ Execute the approved plan. Produce:
 
 ## Run the Deterministic Verifier
 
+Run from inside this demo folder (`02-aec-workflows/01-project-data-cleanup/`):
+
 ```bash
-python3 02-aec-workflows/01-project-data-cleanup/scripts/verify_cleanup.py
+python3 scripts/verify_cleanup.py --sandbox sandbox
 ```
 
 The verifier uses Python 3 standard library only, validates required CSV headers, non-empty data rows, and `math.isfinite()` on numeric area values, and exits `1` on the untouched `sandbox/` with trap IDs matching `ANSWER-KEY.md` 1-to-1.

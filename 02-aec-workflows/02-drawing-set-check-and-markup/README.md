@@ -50,8 +50,10 @@ Using sandbox/plan_A101_schematic.svg as the base underlay, write a new file mar
 
 ## Run the Deterministic Verifier
 
+Run from inside this demo folder (`02-aec-workflows/02-drawing-set-check-and-markup/`):
+
 ```bash
-python3 02-aec-workflows/02-drawing-set-check-and-markup/scripts/verify_drawings.py
+python3 scripts/verify_drawings.py --sandbox sandbox
 ```
 
 The verifier validates required CSV headers, non-empty data rows, and `math.isfinite()` on numeric schedule values. It exits `1` on the untouched `sandbox/` with findings matching `ANSWER-KEY.md` 1-to-1.

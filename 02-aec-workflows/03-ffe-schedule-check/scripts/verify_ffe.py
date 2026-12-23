@@ -49,6 +49,8 @@ INDEX_HEADERS = [
     "verified_date",
 ]
 
+CAL133_VERIFIED_VALUES = {"PASS", "PASSED", "VERIFIED", "CERTIFIED", "COMPLIANT"}
+
 APPROVED_STANDARDS = {
     "LH-CH-402": {"finish": "FN-BLK-MESH", "seat_height_in": 18.0, "min_stc": 0, "min_nrc": 0.0, "cal133_required": False},
     "LH-TB-110": {"finish": "FN-WAL-03", "seat_height_in": 0.0, "min_stc": 0, "min_nrc": 0.0, "cal133_required": False},
@@ -212,10 +214,10 @@ def main() -> int:
 
         if std["cal133_required"]:
             idx_cal = idx_rec["cal133_status"].strip().upper()
-            if cal133 in {"", "MISSING", "UNKNOWN", "TBD"}:
+            if cal133 not in CAL133_VERIFIED_VALUES or idx_cal not in CAL133_VERIFIED_VALUES:
                 findings.append((
                     "FFE-FIRE-01",
-                    f"{item_id} ({sku}): missing CAL 133 fire-rating proof (schedule='{cal133 or 'BLANK'}', Norma index='{idx_cal}'). Do not assume compliance.",
+                    f"{item_id} ({sku}): unverified CAL 133 fire-rating proof (schedule='{cal133 or 'BLANK'}', Norma index='{idx_cal or 'BLANK'}'). Positive verified proof is required in both schedule and Norma index.",
                 ))
                 item_has_issue = True
 

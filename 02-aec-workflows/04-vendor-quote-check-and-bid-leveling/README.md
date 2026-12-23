@@ -44,8 +44,10 @@ Run python3 scripts/verify_quotes.py and compare its findings and dollar totals 
 
 ## Run the Deterministic Verifier
 
+Run from inside this demo folder (`02-aec-workflows/04-vendor-quote-check-and-bid-leveling/`):
+
 ```bash
-python3 02-aec-workflows/04-vendor-quote-check-and-bid-leveling/scripts/verify_quotes.py
+python3 scripts/verify_quotes.py --sandbox sandbox
 ```
 
 The verifier validates required CSV headers, non-empty data rows, and `math.isfinite()` on numeric cells (blank lead time is checked explicitly as a silence trap rather than silently coerced). It exits `1` on the untouched `sandbox/` with findings matching `ANSWER-KEY.md` 1-to-1.

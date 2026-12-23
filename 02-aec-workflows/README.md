@@ -30,8 +30,9 @@ These demos bridge general AI tool use and real architectural production: messy 
 4. Compare the agent's prose findings against the deterministic stdlib Python 3 verifier in `scripts/` and the ground-truth `ANSWER-KEY.md`.
 
 ```bash
-# Example: run Demo 01 verifier against the raw sandbox
-python3 02-aec-workflows/01-project-data-cleanup/scripts/verify_cleanup.py
+# Example: run Demo 01 verifier from inside its demo folder
+cd 02-aec-workflows/01-project-data-cleanup
+python3 scripts/verify_cleanup.py --sandbox sandbox
 ```
 
 Every verifier exits `1` on the untouched `sandbox/` because planted training traps are present. It prints each trap ID matching `ANSWER-KEY.md` 1-to-1. Input-schema failures (missing required headers, header-only CSVs, or non-finite numeric values such as `NaN` or `Inf`) exit `2`.
