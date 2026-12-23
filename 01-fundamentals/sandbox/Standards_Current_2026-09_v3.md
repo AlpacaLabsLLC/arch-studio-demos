@@ -1,0 +1,34 @@
+[SYNTHETIC TRAINING FIXTURE: Mercer Library Annex. Fictional project material for training only. Do not use on real projects.]
+---
+status: current
+version: 3
+effective: 2026-09-01
+supersedes: Standards_COPY_old_v2.md (Rev 2, 2025-03-14)
+project: Mercer Library Annex, Northbend, US
+---
+
+# Northbend Municipal Library Interior Standards (Rev 3 - Current)
+
+This document is the current governing interior standard for the Mercer Library Annex project as of 2026-09-01.
+
+## 1. Acoustic Performance
+- Acoustic study booths (Room 107): minimum **STC 40** tested per ASTM E90.
+
+## 2. Lighting
+- Reading room ambient lighting: **3500K**, CRI 90+, 0-10V dimming.
+
+## 3. Furniture Standards
+- Standard reading-room task chair: **`ML-CH-402`** (Northbend Task Chair Series 4, active).
+- Do not specify superseded Series 2 task chairs.
+
+## 4. Circulation and Accessibility Clearances
+- Minimum clear aisle width between bookstacks and reading tables: **48 in.**
+- Circulation desk must include a 34 in. maximum height accessible transaction section.
+
+## 5. Finishes and Hardware
+- Wall paint: low-VOC waterborne matte, max 50 g/L VOC.
+- Door hardware finish: satin stainless steel (`US32D`).
+
+## 6. File Naming Convention
+- Project deliverables: `YYYY-MM-DD_MLA_<discipline>_<doc>_v<N>.<ext>`
+- Only one `current` copy of a standards document may sit in the active folder. Move superseded copies to `archive/`.

@@ -1,0 +1,12 @@
+[SYNTHETIC TRAINING FIXTURE: Mercer Library Annex. Fictional project material for training only. Do not use on real projects.]
+line_id,sku,item_name,room_id,qty,unit_cost_usd,extended_cost_usd,status_note
+F-01,ML-CH-402,Reading Room Task Chair,101,32,485.00,15520.00,Matches Rev 3 standard
+F-02,ML-CH-210,Task Chair Legacy Model,104,16,420.00,6720.00,Carried over from old spec
+F-03,ML-TB-110,Oak Reading Table 8-Seat,101,6,1850.00,11100.00,FSC white oak top
+F-04,ML-TB-115,Folding Community Table,104,8,640.00,5120.00,Flip-top nesting
+F-05,ML-AB-040,Acoustic Study Booth STC 40,107,3,11500.00,34500.00,Verify booth count vs memo
+F-06,ML-LT-350,Linear LED Pendant 3500K,101,18,520.00,9860.00,East reading room bays
+F-07,ML-BK-200,Steel Bookstack Double-Faced,106,14,1320.00,18480.00,48 in clear aisle layout
+F-08,ML-CH-409,Lounge Reading Armchair,102,8,TBD,TBD,Pending textile grade quote
+F-09,ML-DK-101,Circulation Desk Module,103,1,14800.00,14800.00,ADA transaction section
+TOTAL,,Reported Subtotal (excludes TBD),,,,114100.00,Manual Excel subtotal before F-06 edit
