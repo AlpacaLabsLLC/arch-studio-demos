@@ -73,13 +73,15 @@ The fixture `sandbox/norma_sample_index.csv` is an offline synthetic mirror of a
 
 ## Resetting the Sandbox
 
+Run these commands from the **repository root** (`arch-studio-demos/`). If your terminal is currently inside `01-fundamentals/sandbox/`, move up two levels first with `cd ../..`.
+
 To undo any edits made inside `sandbox/` during Exercises 2 through 6 and restore all eight tracked fixture files to their original state:
 
 ```sh
 git checkout -- 01-fundamentals/sandbox/
 ```
 
-If you also created new untracked files inside `sandbox/` (such as `AGENTS.md`, `CLAUDE.md`, `archive/`, or draft skills) and want a completely clean start, remove those new files manually or inspect them first with:
+If you also created new untracked files inside `sandbox/` (such as `AGENTS.md`, `CLAUDE.md`, `archive/`, or draft skills) and want a completely clean start, remove those new files manually or inspect them first from the repository root with:
 
 ```sh
 git status 01-fundamentals/sandbox/

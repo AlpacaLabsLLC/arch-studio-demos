@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Deterministic checker for Mercer Library Annex synthetic schedule CSVs.
 
-Zero external dependencies (Python 3 standard library only: csv, pathlib, sys).
+Zero external dependencies (Python 3 standard library only: csv, math, pathlib, sys).
 
 Usage:
     python3 verify_schedule.py <room_schedule.csv> <ffe_budget.csv> [norma_sample_index.csv]
@@ -18,8 +18,27 @@ Exit codes:
 from __future__ import annotations
 
 import csv
+import math
 from pathlib import Path
 import sys
+
+ROOM_REQUIRED_COLUMNS = (
+    "room_id",
+    "room_name",
+    "count",
+    "unit_area_sf",
+    "total_area_sf",
+    "unit",
+)
+FFE_REQUIRED_COLUMNS = (
+    "line_id",
+    "sku",
+    "item_name",
+    "qty",
+    "unit_cost_usd",
+    "extended_cost_usd",
+)
+NORMA_INDEX_REQUIRED_COLUMNS = ("sku", "status")
 
 
 def load_csv_with_line_numbers(path: Path) -> tuple[list[str], list[tuple[int, dict[str, str]]]]:
@@ -41,7 +60,7 @@ def load_csv_with_line_numbers(path: Path) -> tuple[list[str], list[tuple[int, d
     if header_idx is None:
         raise ValueError(f"No CSV header row found in {path}")
 
-    header = next(csv.reader([raw_lines[header_idx]]))
+    header = [col.strip() for col in next(csv.reader([raw_lines[header_idx]]))]
     rows: list[tuple[int, dict[str, str]]] = []
     for offset, line in enumerate(raw_lines[header_idx + 1 :], start=header_idx + 2):
         if not line.strip():
@@ -49,31 +68,52 @@ def load_csv_with_line_numbers(path: Path) -> tuple[list[str], list[tuple[int, d
         values = next(csv.reader([line]))
         if len(values) < len(header):
             values.extend([""] * (len(header) - len(values)))
-        row = {col.strip(): val.strip() for col, val in zip(header, values)}
+        row = {col: val.strip() for col, val in zip(header, values)}
         rows.append((offset, row))
 
-    return [col.strip() for col in header], rows
+    return header, rows
+
+
+def missing_columns(header: list[str], required: tuple[str, ...]) -> list[str]:
+    present = set(header)
+    return [col for col in required if col not in present]
 
 
 def parse_number(value: str) -> float | None:
-    """Return float value for numeric strings, or None if blank/non-numeric."""
+    """Return finite float value for numeric strings, or None if blank/invalid."""
     cleaned = value.replace(",", "").replace("$", "").strip()
     if not cleaned:
         return None
     try:
-        return float(cleaned)
+        num = float(cleaned)
     except ValueError:
         return None
+    if not math.isfinite(num):
+        return None
+    return num
 
 
 def check_room_schedule(path: Path) -> list[str]:
     issues: list[str] = []
-    _, rows = load_csv_with_line_numbers(path)
+    try:
+        header, rows = load_csv_with_line_numbers(path)
+    except ValueError as exc:
+        return [f"[ROOM] {exc}"]
+
+    missing = missing_columns(header, ROOM_REQUIRED_COLUMNS)
+    if missing:
+        return [
+            f"[ROOM] missing required column(s) in {path}: {', '.join(missing)}"
+        ]
+
+    if not rows:
+        return [f"[ROOM] no non-empty data rows found in {path}"]
 
     seen_ids: dict[str, int] = {}
     reported_total: tuple[int, float] | None = None
     sum_reported_area = 0.0
     units_seen: set[str] = set()
+    data_rows = 0
 
     for line_no, row in rows:
         room_id = row.get("room_id", "")
@@ -89,6 +129,8 @@ def check_room_schedule(path: Path) -> list[str]:
             else:
                 reported_total = (line_no, val)
             continue
+
+        data_rows += 1
 
         if room_id in seen_ids:
             issues.append(
@@ -159,29 +201,62 @@ def check_room_schedule(path: Path) -> list[str]:
                 f"(difference: {diff:+,.2f})"
             )
 
+    if data_rows == 0:
+        issues.append(f"[ROOM] no non-empty room data rows found in {path}")
+
     return issues
 
 
-def load_norma_index(path: Path) -> dict[str, dict[str, str]]:
+def load_norma_index(path: Path) -> tuple[dict[str, dict[str, str]] | None, list[str]]:
     """Load offline synthetic Norma index mirror keyed by SKU."""
-    _, rows = load_csv_with_line_numbers(path)
+    try:
+        header, rows = load_csv_with_line_numbers(path)
+    except ValueError as exc:
+        return None, [f"[IDX]  {exc}"]
+
+    missing = missing_columns(header, NORMA_INDEX_REQUIRED_COLUMNS)
+    if missing:
+        return None, [
+            f"[IDX]  missing required column(s) in {path}: {', '.join(missing)}"
+        ]
+
+    if not rows:
+        return None, [f"[IDX]  no non-empty data rows found in {path}"]
+
     index: dict[str, dict[str, str]] = {}
     for _, row in rows:
         sku = row.get("sku", "").strip()
         if sku:
             index[sku] = row
-    return index
+
+    if not index:
+        return None, [f"[IDX]  no rows with a non-empty sku value found in {path}"]
+
+    return index, []
 
 
 def check_ffe_budget(path: Path, norma_index: dict[str, dict[str, str]] | None) -> list[str]:
     issues: list[str] = []
-    _, rows = load_csv_with_line_numbers(path)
+    try:
+        header, rows = load_csv_with_line_numbers(path)
+    except ValueError as exc:
+        return [f"[FFE]  {exc}"]
+
+    missing = missing_columns(header, FFE_REQUIRED_COLUMNS)
+    if missing:
+        return [
+            f"[FFE]  missing required column(s) in {path}: {', '.join(missing)}"
+        ]
+
+    if not rows:
+        return [f"[FFE]  no non-empty data rows found in {path}"]
 
     seen_ids: dict[str, int] = {}
     reported_total: tuple[int, float] | None = None
     sum_reported_ext = 0.0
     sum_recomputed_ext = 0.0
     non_numeric_lines = 0
+    data_rows = 0
 
     for line_no, row in rows:
         line_id = row.get("line_id", "")
@@ -198,6 +273,8 @@ def check_ffe_budget(path: Path, norma_index: dict[str, dict[str, str]] | None) 
             else:
                 reported_total = (line_no, val)
             continue
+
+        data_rows += 1
 
         if line_id in seen_ids:
             issues.append(
@@ -283,6 +360,9 @@ def check_ffe_budget(path: Path, norma_index: dict[str, dict[str, str]] | None) 
                 f"(difference: {diff_recomputed:+,.2f})"
             )
 
+    if data_rows == 0:
+        issues.append(f"[FFE]  no non-empty FF&E line item rows found in {path}")
+
     return issues
 
 
@@ -314,7 +394,10 @@ def main(argv: list[str]) -> int:
             print(f"Error: file not found: {p}", file=sys.stderr)
             return 2
 
-    norma_index = load_norma_index(index_path) if index_path is not None else None
+    if index_path is not None:
+        norma_index, index_issues = load_norma_index(index_path)
+    else:
+        norma_index, index_issues = None, []
 
     print("Mercer Library Annex - Deterministic Schedule & Budget Check")
     print(f"Room schedule : {room_path}")
@@ -326,7 +409,7 @@ def main(argv: list[str]) -> int:
     print("-" * 68)
 
     room_issues = check_room_schedule(room_path)
-    ffe_issues = check_ffe_budget(ffe_path, norma_index)
+    ffe_issues = index_issues + check_ffe_budget(ffe_path, norma_index)
     all_issues = room_issues + ffe_issues
 
     if not all_issues:

@@ -320,7 +320,7 @@ Before treating any AI output as ready to leave your desk (or before promoting a
 ### Pass Criteria
 
 - [ ] You ran both the prose-only LLM audit and `scripts/verify_schedule.py` on the same files.
-- [ ] You recorded at least one concrete difference between what prose caught/missed and what deterministic code caught (and noted one cross-file conflict code cannot see).
+- [ ] You compared the prose-only LLM audit against the deterministic script output (recording either a concrete mismatch between them or confirming the prose audit matched all 13 script findings) and noted one cross-file conflict code cannot see.
 - [ ] You completed all 5 rows of the 5-Point Verification Gate.
 - [ ] You updated [PROGRESS.md](PROGRESS.md) to 6 of 6 exercises!
 
