@@ -1,0 +1,16 @@
+[SYNTHETIC TRAINING FIXTURE: Lever House, 14th Floor Commercial Fit-Out (390 Park Ave, NYC). Fictional training scenario set in a historic landmark building. Do not use on real projects.]
+
+SHEET: A-201
+TITLE: Reflected Ceiling and Lighting Plan
+REVISION: Rev B
+DATE: 2026-10-08
+SCALE: 1/8" = 1'-0"
+PROJECT: Lever House, 14th Floor Commercial Fit-Out (390 Park Ave, NYC)
+
+LIGHTING AND CEILING CALLOUTS:
+- RCP-01 (Room 1402): Open Work Zone A, linear suspended LED fixture LH-LT-205 specified at 4000K nominal.
+- RCP-02 (Room 1403): Main Boardroom, recessed linear LED fixtures at 3500K nominal, dimmable.
+- RCP-03 (Room 1409): East Corridor, north egress turn toward stair exit. Illuminated exit-sign tag omitted from plan.
+
+GENERAL NOTES:
+- Coordinate ceiling grid and suspended luminaire mounting heights with structural slab soffit.

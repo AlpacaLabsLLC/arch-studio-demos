@@ -1,0 +1,14 @@
+[SYNTHETIC TRAINING FIXTURE: Lever House, 14th Floor Commercial Fit-Out (390 Park Ave, NYC). Fictional training scenario set in a historic landmark building. Do not use on real projects.]
+item_id,room_id,sku,product_name,qty,unit_cost_usd,line_total_usd,seat_height_in,finish_code,acoustic_stc,nrc_rating,cal133_proof,source_note
+FFE-01,1402,LH-CH-402,Task Chair Ergonomic Mesh,24,620.00,14880.00,20.0,FN-BLK-MESH,0,0,N/A,Check seat height vs v3
+FFE-02,1402,LH-CH-210,Task Chair Legacy Frame,6,540.00,3240.00,18.0,FN-BLK-MESH,0,0,N/A,Legacy spare row
+FFE-03,1404,LH-CH-409,Task Chair Mesh Near-Match,8,560.00,4480.00,19.5,FN-BLK-MESH,0,0,N/A,Dealer alternate
+FFE-04,1403,LH-TB-110,Boardroom Table 120x48,2,4500.00,9000.00,0,FN-MAP-01,0,0,N/A,Check veneer finish
+FFE-05,1402,LH-LT-205,Linear Suspended LED 3500K,16,475.00,7600.00,0,FN-ALU-MAT,0,0,N/A,Baseline luminaire
+FFE-06,1407,LH-PB-301,Single Acoustic Phone Booth,4,7200.00,28800.00,0,FN-OAK-FLT,35,0,N/A,Check STC rating
+FFE-07,1401,LH-LG-150,Public Lounge Sofa 3-Seat,2,3400.00,6800.00,17.5,FN-GRY-TWL,0,0,MISSING,Public lounge seating
+FFE-08,1402,LH-DK-200,Height-Adjustable Desk 60x30,18,950.00,16200.00,0,FN-OAK-MAT,0,0,N/A,Check line extension
+FFE-09,1403,LH-ST-080,Credenza Storage Unit 72,2,2100.00,4200.00,0,FN-WAL-03,0,0,N/A,Approved baseline
+FFE-10,1401,LH-ST-090,Lounge Coffee Table,2,880.00,1760.00,0,FN-TRZ-WHT,0,0,N/A,Approved baseline
+FFE-11,1403,LH-AC-112,Acoustic Baffle Panel,12,320.00,3840.00,0,FN-FELT-CHR,0,0.70,N/A,Check NRC spec
+FFE-12,1408,LH-CR-050,Cafe Stool 30in,10,410.00,4100.00,30.0,FN-BLK-STL,0,0,N/A,Approved baseline

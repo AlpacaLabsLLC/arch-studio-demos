@@ -1,0 +1,7 @@
+[SYNTHETIC TRAINING FIXTURE: Lever House, 14th Floor Commercial Fit-Out (390 Park Ave, NYC). Fictional training scenario set in a historic landmark building. Do not use on real projects.]
+item_code,approved_sku,description,required_qty,requires_union_install,requires_freight,max_lead_time_weeks
+PKG-01,LH-CH-402,Task Chair Ergonomic Mesh,48,YES,YES,10
+PKG-02,LH-DK-200,Height-Adjustable Workstation Desk 60x30,24,YES,YES,10
+PKG-03,LH-TB-110,Boardroom Table 120x48,2,YES,YES,10
+PKG-04,LH-PB-301,Single Acoustic Phone Booth STC 40,4,YES,YES,10
+PKG-05,LH-LT-205,Linear Suspended LED 3500K,16,YES,YES,10

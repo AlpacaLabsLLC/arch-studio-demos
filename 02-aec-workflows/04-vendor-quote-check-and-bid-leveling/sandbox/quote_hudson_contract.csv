@@ -1,0 +1,7 @@
+[SYNTHETIC TRAINING FIXTURE: Lever House, 14th Floor Commercial Fit-Out (390 Park Ave, NYC). Fictional training scenario set in a historic landmark building. Do not use on real projects.]
+vendor,item_code,quoted_sku,description,qty,unit_price_usd,stated_line_total_usd,freight_included,freight_usd,union_install_included,union_install_usd,lead_time_weeks,trim_status,footnote
+Hudson Contract,PKG-01,LH-CH-402,Task Chair Ergonomic Mesh,48,620.00,29760.00,YES,0.00,YES,0.00,9,SPECIFIED,Includes freight and union inside delivery/install
+Hudson Contract,PKG-02,LH-DK-200,Height-Adjustable Workstation Desk 60x30,24,950.00,22800.00,YES,0.00,YES,0.00,9,SPECIFIED,Includes freight and union inside delivery/install
+Hudson Contract,PKG-03,LH-TB-110,Boardroom Table 120x48,2,4500.00,9000.00,YES,0.00,YES,0.00,9,SPECIFIED,Walnut veneer FN-WAL-03
+Hudson Contract,PKG-04,LH-PB-301,Single Acoustic Phone Booth STC 40,4,7200.00,28800.00,YES,0.00,YES,0.00,9,TBD,Exterior trim finish selection TBD pending sample sign-off
+Hudson Contract,PKG-05,LH-LT-205,Linear Suspended LED 3500K,16,475.00,7600.00,YES,0.00,YES,0.00,9,SPECIFIED,3500K nominal per Standards v3

@@ -1,0 +1,16 @@
+[SYNTHETIC TRAINING FIXTURE: Lever House, 14th Floor Commercial Fit-Out (390 Park Ave, NYC). Fictional training scenario set in a historic landmark building. Do not use on real projects.]
+room_id,room_name,area_value,area_unit,headcount,source_file,standards_ref,effective_date,status_note
+1401,Reception Lounge,600,sf,12,site_walk_notes_raw.txt,LeverHouse_Standards_v3_current.md,2026-09-15,Confirmed
+1402,Open Work Zone A,1800,sf,24,intake_email_thread.txt,LeverHouse_Standards_COPY_old_v2.md,2025-11-01,Check lighting CCT
+1403,Main Boardroom,500,sf,16,site_walk_notes_raw.txt,LeverHouse_Standards_v3_current.md,2026-09-15,Confirmed baseline
+1403,Main Boardroom,500.0,sf,16,intake_email_thread.txt,LeverHouse_Standards_v3_current.md,2026-09-15,Pasted from email
+1404,Conference Room B,300,sf,8,intake_email_thread.txt,LeverHouse_Standards_v3_current.md,2026-08-01,Check date
+1405,Focus Room 1,120,sf,2,site_walk_notes_raw.txt,LeverHouse_Standards_v3_current.md,2026-09-15,Confirmed
+1405,Focus Room 1,11.15,sqm,2,intake_email_thread.txt,LeverHouse_Standards_v3_current.md,2026-09-15,Metric paste
+1406,Focus Room 2,120,sf,2,site_walk_notes_raw.txt,LeverHouse_Standards_v3_current.md,2026-09-15,Confirmed
+1407,Phone Booth Bank,100,sf,4,site_walk_notes_raw.txt,LeverHouse_Standards_COPY_old_v2.md,2025-11-01,Old booth standard
+1408,Pantry / Cafe,41.81,sqm,TBD,intake_email_thread.txt,LeverHouse_Standards_v3_current.md,2026-09-15,Awaiting catering count
+1409,East Corridor,300,sf,0,site_walk_notes_raw.txt,LeverHouse_Standards_v3_current.md,2026-09-15,Circulation
+1410,Core Vestibule / Copy Zone,240,sf,2,site_walk_notes_raw.txt,LeverHouse_Standards_v3_current.md,2026-09-15,Confirmed
+1411,Wellness / Quiet Room,120,ft2,1,site_walk_notes_raw.txt,LeverHouse_Standards_v3_current.md,2026-09-15,Non-canonical unit string
+1412,IT / IDF Closet,80,sf,0,site_walk_notes_raw.txt,LeverHouse_Standards_v3_current.md,2026-09-15,Support

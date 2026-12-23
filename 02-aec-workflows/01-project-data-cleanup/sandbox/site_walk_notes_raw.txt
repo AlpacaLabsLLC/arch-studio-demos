@@ -1,0 +1,13 @@
+[SYNTHETIC TRAINING FIXTURE: Lever House, 14th Floor Commercial Fit-Out (390 Park Ave, NYC). Fictional training scenario set in a historic landmark building. Do not use on real projects.]
+
+SITE WALK NOTES - LEVER HOUSE 14F (RAW, UNEDITED)
+Date: 2026-10-03
+Walked by: Elena Park (Project Architect)
+
+- east side corridor felt wide, maybe 5 ft nominal? didn't re-measure door leaf inside focus rm 1.
+- counted booth power whips near core: looked like 4 slots marked on slab, though an old markup in the binder still says 2 booths (probably v2 binder!).
+- main boardroom 1403: tape check pending after gypsum shift; rough sketch from last month noted ~420 sf, program CSV says 500 sf. flag to confirm against Rev B plan.
+- pantry 1408 area came in on a metric PDF snippet (41.81 sqm). headcount seating target not confirmed yet.
+- facilities team mentioned someone copied an old standards file ("COPY_old_v2") into the shared intake folder.
+- lighting mock-up: fixture box on site had 4000K label; check whether that's a legacy v2 leftover since v3 calls for 3500K.
+- NOTE: did NOT receive any landmark (LPC) filing memo or governing NYC code edition sheet from the landlord rep. leave blank / open RFI.
