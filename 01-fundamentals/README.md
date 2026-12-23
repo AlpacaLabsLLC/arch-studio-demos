@@ -93,4 +93,4 @@ git status 01-fundamentals/sandbox/
 
 - Public skill packages: [AlpacaLabsLLC/skills-for-architects](https://github.com/AlpacaLabsLLC/skills-for-architects)
 - Full learning roadmap: [ALPA Three-Track AI Reading and Teaching Guide](https://alpa.llc/docs/ai-reading-and-teaching-guide/)
-- Advanced CAD and multi-agent evaluations: see Tier 2 in the [repository README](../README.md)
+- Advanced CAD and multi-agent evaluations: see Tier 3 in the [repository README](../README.md)
