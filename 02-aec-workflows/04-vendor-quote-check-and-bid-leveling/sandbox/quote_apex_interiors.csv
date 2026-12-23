@@ -1,0 +1,7 @@
+[SYNTHETIC TRAINING FIXTURE: Lever House, 14th Floor Commercial Fit-Out (390 Park Ave, NYC). Fictional training scenario set in a historic landmark building. Do not use on real projects.]
+vendor,item_code,quoted_sku,description,qty,unit_price_usd,stated_line_total_usd,freight_included,freight_usd,union_install_included,union_install_usd,lead_time_weeks,trim_status,footnote
+Apex Interiors,PKG-01,LH-CH-402,Task Chair Ergonomic Mesh,42,580.00,24360.00,YES,0.00,NO,0.00,8,SPECIFIED,Standard warranty applies
+Apex Interiors,PKG-02,LH-DK-200,Height-Adjustable Workstation Desk 60x30,24,890.00,20460.00,YES,0.00,NO,0.00,8,SPECIFIED,Laminate edge per standard
+Apex Interiors,PKG-03,LH-TB-110,Boardroom Table 120x48,2,4200.00,8400.00,YES,0.00,NO,0.00,8,SPECIFIED,Power grommets included
+Apex Interiors,PKG-04,LH-PB-301,Single Acoustic Phone Booth STC 40,4,6800.00,27200.00,YES,0.00,NO,0.00,8,SPECIFIED,Oak felt trim confirmed
+Apex Interiors,PKG-05,LH-LT-205,Linear Suspended LED 3500K,16,450.00,7200.00,YES,0.00,NO,0.00,8,SPECIFIED,Union delivery and inside installation excluded; billed separately as T&M per building rules

@@ -1,0 +1,25 @@
+[SYNTHETIC TRAINING FIXTURE: Lever House, 14th Floor Commercial Fit-Out (390 Park Ave, NYC). Fictional training scenario set in a historic landmark building. Do not use on real projects.]
+
+--- MESSAGE 1 ---
+Date: 2026-09-10
+From: David Chen (Facilities Lead)
+Subject: 14F Fit-Out Standards & Kickoff
+Hi team, please use our v2 standards file (LeverHouse_Standards_COPY_old_v2.md, effective 2025-11-01) for the initial takeoff: 4000K lighting and 2 phone booths at STC 32.
+
+--- MESSAGE 2 ---
+Date: 2026-09-18
+From: Elena Park (Project Architect)
+Subject: RE: 14F Fit-Out Standards & Kickoff
+Heads up: v3 went live on 2026-09-15 (LeverHouse_Standards_v3_current.md). That supersedes v2. Moving forward we must track 3500K lighting, 4 single phone booths at STC 40, and sf units only in the master room program CSV.
+
+--- MESSAGE 3 ---
+Date: 2026-10-02
+From: Priya Patel (Workplace Strategist)
+Subject: RE: 14F Room Program CSV Upload
+Attaching room_program_raw.csv. I pulled two rows from the European workplace benchmark sheet (metric sqm) and pasted a couple rows quickly after yesterday's call, so please check for duplicate room IDs and stale standards references before locking the baseline.
+
+--- MESSAGE 4 ---
+Date: 2026-10-05
+From: Samir Rao (Lighting Consultant)
+Subject: RE: 14F Room Program CSV Upload
+Also flagging two open items: pantry 1408 headcount is still TBD pending final catering count, and we still have not seen the landlord's historic preservation / LPC filing packet or governing code edition memo. Do not assume dates or filing numbers.

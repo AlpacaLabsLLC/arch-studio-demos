@@ -1,0 +1,14 @@
+[SYNTHETIC TRAINING FIXTURE: Lever House, 14th Floor Commercial Fit-Out (390 Park Ave, NYC). Fictional training scenario set in a historic landmark building. Do not use on real projects.]
+sku,manufacturer,product_name,category,status,discontinued_date,seat_height_in,acoustic_stc,nrc_rating,cal133_status,default_finish,index_source,verified_date
+LH-CH-402,Harborline Seating,Task Chair Ergonomic Mesh,Seating,active,,18.0,0,0,N/A,FN-BLK-MESH,mcp.normaindex.com (offline snapshot),2026-10-01
+LH-CH-210,Harborline Seating,Task Chair Legacy Frame,Seating,discontinued,2026-04-01,18.0,0,0,N/A,FN-BLK-MESH,mcp.normaindex.com (offline snapshot),2026-10-01
+LH-CH-409,Harborline Seating,Task Chair Mesh Near-Match,Seating,active,,19.5,0,0,N/A,FN-BLK-MESH,mcp.normaindex.com (offline snapshot),2026-10-01
+LH-TB-110,Parkline Millwork,Boardroom Table 120x48,Tables,active,,0,0,0,N/A,FN-WAL-03,mcp.normaindex.com (offline snapshot),2026-10-01
+LH-LT-205,Helios Architectural,Linear Suspended LED 3500K,Lighting,active,,0,0,0,N/A,FN-ALU-MAT,mcp.normaindex.com (offline snapshot),2026-10-01
+LH-PB-301,QuietPod Systems,Single Acoustic Phone Booth,Acoustic,active,,0,40,0,N/A,FN-OAK-FLT,mcp.normaindex.com (offline snapshot),2026-10-01
+LH-LG-150,Midtown Contract,Public Lounge Sofa 3-Seat,Seating,active,,17.5,0,0,UNKNOWN,FN-GRY-TWL,mcp.normaindex.com (offline snapshot),2026-10-01
+LH-DK-200,Kinetix Systems,Height-Adjustable Desk 60x30,Workstations,active,,0,0,0,N/A,FN-OAK-MAT,mcp.normaindex.com (offline snapshot),2026-10-01
+LH-ST-080,Parkline Millwork,Credenza Storage Unit 72,Storage,active,,0,0,0,N/A,FN-WAL-03,mcp.normaindex.com (offline snapshot),2026-10-01
+LH-ST-090,StoneForm Studio,Lounge Coffee Table,Tables,active,,0,0,0,N/A,FN-TRZ-WHT,mcp.normaindex.com (offline snapshot),2026-10-01
+LH-AC-112,Resonate Wall,Acoustic Baffle Panel,Acoustic,active,,0,0,0.85,N/A,FN-FELT-CHR,mcp.normaindex.com (offline snapshot),2026-10-01
+LH-CR-050,Foundry Metal,Cafe Stool 30in,Seating,active,,30.0,0,0,N/A,FN-BLK-STL,mcp.normaindex.com (offline snapshot),2026-10-01

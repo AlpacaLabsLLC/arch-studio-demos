@@ -1,0 +1,29 @@
+[SYNTHETIC TRAINING FIXTURE: Lever House, 14th Floor Commercial Fit-Out (390 Park Ave, NYC). Fictional training scenario set in a historic landmark building. Do not use on real projects.]
+
+SHEET: A-101
+TITLE: 14th Floor Partition and Furniture Plan
+REVISION: Rev B
+DATE: 2026-10-08
+SCALE: 1/8" = 1'-0"
+PROJECT: Lever House, 14th Floor Commercial Fit-Out (390 Park Ave, NYC)
+
+KEYNOTES AND CALLOUTS:
+- KN-01 (Room 1401): Reception Lounge, 20'-0" x 30'-0" = 600 NSF.
+- KN-02 (Room 1402): Open Work Zone A, 30'-0" x 60'-0" = 1800 NSF. Coordinate suspended linear lighting at 3500K per Standards v3 (ref A-201).
+- KN-03 (Room 1403): Main Boardroom, 20'-0" x 25'-0" = 500 NSF.
+- KN-04 (Room 1404): Conference Room B, 15'-0" x 20'-0" = 300 NSF.
+- KN-05 (Room 1405): Focus Room 1, 10'-0" x 12'-0" = 120 NSF. Verify clear door opening >= 36 in.
+- KN-06 (Room 1406): Focus Room 2, 10'-0" x 12'-0" = 120 NSF.
+- KN-07 (Room 1407): Phone Booth Bank, 5'-0" x 20'-0" = 100 NSF. Provide 4 single acoustic booths (PB-01, PB-02, PB-03, PB-04), STC 40 min.
+- KN-08 (Room 1408): Pantry / Cafe, 18'-0" x 25'-0" = 450 NSF.
+- KN-09 (Room 1409): East Corridor, 5'-0" x 60'-0" = 300 NSF. Clear corridor width 60 in nominal (44 in min required). Exit-sign location coordinated on A-201.
+- KN-10 (Room 1410): Core Vestibule / Copy Zone, 12'-0" x 20'-0" = 240 NSF.
+- KN-11 (Room 1411): Wellness / Quiet Room, 10'-0" x 12'-0" = 120 NSF. Coordinate 60 in ADA turning circle on A-102.
+- KN-12 (Room 1412): IT / IDF Closet, 8'-0" x 10'-0" = 80 NSF.
+
+DOOR TAGS SHOWN ON PLAN A-101:
+D-1401, D-1402, D-1403, D-1404, D-1405, D-1406, D-1408, D-1410, D-1411, D-1412
+
+GENERAL NOTES:
+- All dimensions are clear interior face-of-partition unless noted otherwise.
+- Cross-check schedule tags, revision dates, and enlarged core sheet A-102 prior to issue.

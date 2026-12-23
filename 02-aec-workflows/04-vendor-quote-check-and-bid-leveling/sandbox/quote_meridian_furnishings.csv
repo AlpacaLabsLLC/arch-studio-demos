@@ -1,0 +1,7 @@
+[SYNTHETIC TRAINING FIXTURE: Lever House, 14th Floor Commercial Fit-Out (390 Park Ave, NYC). Fictional training scenario set in a historic landmark building. Do not use on real projects.]
+vendor,item_code,quoted_sku,description,qty,unit_price_usd,stated_line_total_usd,freight_included,freight_usd,union_install_included,union_install_usd,lead_time_weeks,trim_status,footnote
+Meridian Furnishings,PKG-01,LH-CH-409,Task Chair Mesh Near-Match (Alternate),48,550.00,26400.00,YES,0.00,YES,0.00,,SPECIFIED,Value-engineered alternate chair
+Meridian Furnishings,PKG-02,LH-DK-200,Height-Adjustable Workstation Desk 60x30,24,910.00,21840.00,YES,0.00,YES,0.00,,SPECIFIED,Freight and union delivery included in unit pricing
+Meridian Furnishings,PKG-03,LH-TB-110,Boardroom Table 120x48,2,4350.00,8700.00,YES,0.00,YES,0.00,,SPECIFIED,Walnut veneer FN-WAL-03
+Meridian Furnishings,PKG-04,LH-PB-301,Single Acoustic Phone Booth STC 40,4,7000.00,28000.00,YES,0.00,YES,0.00,,SPECIFIED,Oak felt trim confirmed
+Meridian Furnishings,PKG-05,LH-LT-205,Linear Suspended LED 3500K,16,460.00,7360.00,YES,0.00,YES,0.00,,SPECIFIED,Lead time pending factory confirmation

@@ -1,0 +1,16 @@
+[SYNTHETIC TRAINING FIXTURE: Lever House, 14th Floor Commercial Fit-Out (390 Park Ave, NYC). Fictional training scenario set in a historic landmark building. Do not use on real projects.]
+
+SHEET: A-102
+TITLE: Enlarged Core and Boardroom Plan
+REVISION: Rev A
+DATE: 2026-09-20
+SCALE: 1/4" = 1'-0"
+PROJECT: Lever House, 14th Floor Commercial Fit-Out (390 Park Ave, NYC)
+
+KEYNOTES AND CALLOUTS:
+- EC-01 (Room 1403): Main Boardroom, 20'-0" x 21'-0" = 420 NSF. Demising wall shifted west from earlier layout.
+- EC-02 (Room 1407): Phone Booth Bank, provide 3 single acoustic booths (PB-01, PB-02, PB-03).
+- EC-03 (Room 1411): Wellness / Quiet Room vestibule shown; 60 in ADA turning-circle callout NOT shown on sheet.
+
+GENERAL NOTES:
+- Verify alignment of demising wall and booth count with overall floor plan A-101 before issuing for pricing.
